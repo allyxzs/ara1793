@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "name": "Corner flag low angle",
+      "priority": 9,
+      "light": 7,
+      "access": 8
+    },
+    {
+      "name": "Bench reaction",
+      "priority": 8,
+      "light": 6,
+      "access": 5
+    },
+    {
+      "name": "Finish-line head-on",
+      "priority": 10,
+      "light": 8,
+      "access": 6
+    },
+    {
+      "name": "Crowd wide shot",
+      "priority": 6,
+      "light": 9,
+      "access": 9
+    }
+  ]
+}
